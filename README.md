@@ -32,7 +32,7 @@ An interactive Computer Vision web app that analyzes images and explains what is
     Make sure to keep your API keys secure and never commit them to GitHub.
     
 🌐 Live Demo
-    (deployed Streamlit link will be added here soon)
+    Deployed Streamlit link:https://shafa-s-object-finder-and-detector-bl98mwjkrtqw7qggh6hdqx.streamlit.app/
 
 📸 Demo Preview:
     <img width="635" height="760" alt="Screenshot 2026-03-17 at 10 59 45 PM" src="https://github.com/user-attachments/assets/8660c74f-3be1-4bf0-9d52-841648b365eb" />
