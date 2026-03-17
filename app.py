@@ -2,17 +2,14 @@ import streamlit as st
 import requests
 from PIL import Image
 from PIL import ImageDraw
-from dotenv import load_dotenv
-import os
+
 
 # ✅ Must be first Streamlit command
 st.set_page_config(page_title="AI Vision App")
 
 # 🔑 Azure Credentials
-load_dotenv()
-
-KEY = os.getenv("AZURE_KEY")
-ENDPOINT = os.getenv("AZURE_ENDPOINT")
+KEY = st.secrets["AZURE_KEY"]
+ENDPOINT = st.secrets["AZURE_ENDPOINT"]
 
 # 🎯 Title
 st.title("Shafa's object finder and detector")
